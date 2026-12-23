@@ -11,6 +11,7 @@
     "lint:ruff": ".venv/bin/python -m ruff check .",
     "lint:types": ".venv/bin/python -m mypy",
     "clean": "rm -rf .venv dist build src/*.egg-info .pytest_cache .mypy_cache .ruff_cache",
-    "ci": "npm run lint && npm run test"
+    "ci": "npm run lint && npm run test",
+    "run:setup": "./scripts/run.sh"
   }
 }
