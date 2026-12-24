@@ -7,11 +7,11 @@
     "dev": ".venv/bin/python -m surfanalysis.cli --help",
     "test": ".venv/bin/python -m pytest",
     "build": "python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'",
-    "lint": "npx npm-run-all --parallel lint:*",
+    "lint": "pnpm run \"/^lint:[^:]+$/\"",
     "lint:ruff": ".venv/bin/python -m ruff check .",
     "lint:types": ".venv/bin/python -m mypy",
     "clean": "rm -rf .venv dist build src/*.egg-info .pytest_cache .mypy_cache .ruff_cache",
-    "ci": "npm run lint && npm run test",
+    "ci": "pnpm run lint && pnpm run test",
     "run:setup": "./scripts/run.sh"
   }
 }
